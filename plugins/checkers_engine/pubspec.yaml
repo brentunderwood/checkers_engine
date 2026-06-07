@@ -1,0 +1,26 @@
+name: checkers_engine_native
+description: Native checkers engine FFI plugin for ascent_games integration.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: '>=3.0.0'
+
+dependencies:
+  ffi: ^2.1.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.ascent.checkers_engine
+        pluginClass: CheckersEnginePlugin
+      ios:
+        pluginClass: CheckersEnginePlugin

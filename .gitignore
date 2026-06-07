@@ -1,0 +1,28 @@
+# Build / IDE
+build/
+.dart_tool/
+.idea/
+*.iml
+
+# Native
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.plugins
+android/.gradle/
+android/local.properties
+android/**/.cxx/
+ios/Pods/
+ios/.symlinks/
+plugins/**/.cxx/
+
+# OS
+.DS_Store
+Thumbs.db
